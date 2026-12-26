@@ -89,7 +89,8 @@
    "match": [
     "\\bin (the next )?\\d+ (seconds|minutes|hours)\\b",
     "\\bby the end of this video\\b",
-    "\\bunder \\d+\\b"
+    "\\bunder \\d+\\b",
+    "\\bdalam (milidetik|hitungan detik|\\d+ (detik|menit|jam))\\b"
    ]
   },
   {
@@ -111,7 +112,7 @@
    "example": "Why do your videos die at 30 seconds when the topic is fine?",
    "fails_when": "Must be the viewer's question, not yours. Pull it from your own comments.",
    "match": [
-    "^(why|how|what|when|should|can|do|does|is)\\b",
+    "^(why|how|what|when|should|can|do|does|is|kenapa|mengapa|gimana|bagaimana|apa|kok|kapan)\\b",
     "\\?\\s*$"
    ]
   },
@@ -137,7 +138,8 @@
     "\\b(broke|break|breaking) (it )?down\\b",
     "\\bteardown\\b",
     "\\banalys(ed|ed|is|e)\\b",
-    "\\bI pulled\\b"
+    "\\bI pulled\\b",
+    "\\b(cara kerja|di balik|bedah|arsitektur|mekanisme)\\b"
    ]
   },
   {
@@ -162,7 +164,8 @@
     "\\bdo not\\b",
     "\\bdon'?t (upload|post|publish|start)\\b",
     "\\bbefore you\\b",
-    "\\bstop\\b"
+    "\\bstop\\b",
+    "\\b(jangan|ujung tanduk|bahaya|awas|berhenti)\\b"
    ]
   },
   {
@@ -198,7 +201,8 @@
    "match": [
     "\\b(nobody|almost nobody|most people) (knows?|opens?|uses?)\\b",
     "\\bhidden\\b",
-    "\\bburied\\b"
+    "\\bburied\\b",
+    "\\b(rahasia|jarang diketahui|yang disembunyikan)\\b"
    ]
   },
   {
@@ -224,7 +228,8 @@
     "\\bvs\\.?\\b",
     "\\bversus\\b",
     "\\bwhich (one )?(is|wins)\\b",
-    "\\bsame .* (three|two) ways\\b"
+    "\\bsame .* (three|two) ways\\b",
+    "\\b(bedanya|pengganti|dibanding)\\b"
    ]
   },
   {
@@ -236,7 +241,8 @@
    "match": [
     "\\bevery (video|post) .* starts\\b",
     "\\bit all (starts|started)\\b",
-    "\\bthe (real )?reason\\b"
+    "\\bthe (real )?reason\\b",
+    "\\b(tahun 19\\d\\d|awal mula|asal usul|sejarah)\\b"
    ]
   },
   {
